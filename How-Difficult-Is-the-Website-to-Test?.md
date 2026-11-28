@@ -2,7 +2,6 @@
 
 The first step is to understand how much time it would take for you to test for SQLi.
 
-How hard is it?
 In this step, you need to understand the website, how it was created, how it works, and if it's even worth spending time on it. A website built with modern frameworks, with no special search bars for example, or with strong WAF protection may not be easy to test for SQLi.
 
 For that, we use Wappalyzer, which is a browser extension used to learn more about a website.
