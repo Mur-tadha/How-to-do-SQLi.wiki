@@ -10,17 +10,17 @@ The first step is to install Wappalyzer as an extension. There are a lot of reso
 
 Once you install Wappalyzer, you will find a lot of different information, some of these info are:
 
-1. Open-Source CMS (HIGH ATTACK SURFACE)
+1-Open-Source CMS (HIGH ATTACK SURFACE)
 A Content Management System (CMS) is software that lets people build and manage websites without coding everything. Such as WordPress.
 
 Examples:
-Drupal (7, 8, 9, 10)
-WordPress
+* Drupal (7, 8, 9, 10)
+* WordPress
 
 Why they are important:
-Large install base = common security issues
-Plugins/modules = larger attack surface
-Extensions are one of the major source of vulnerabilities 
+* Large install base = common security issues
+* Plugins/modules = larger attack surface
+* Extensions are one of the major source of vulnerabilities 
 
 HIGH SECURITY RISK EXAMPLES
 Drupal 7 = HIGH RISK
