@@ -1,7 +1,9 @@
 
 # Understanding Input Handling and Payload Structure
 
-In this part, all you need to do is answer two questions:
+In this section, you are not going to try anything yet. All you are going to do is understand how SQL queries are structured, how they handle user input, and what you need to consider when constructing a payload.
+
+You simply need to do is answer two questions:
 
 1. How is my input being handled in the backend?
 2. What do I need to put before and at the end of the payload, if anything?
