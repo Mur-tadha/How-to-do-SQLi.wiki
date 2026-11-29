@@ -23,10 +23,8 @@ Why they are important:
 * Extensions are one of the major source of vulnerabilities 
 
 HIGH SECURITY RISK EXAMPLES
-Drupal 7 = HIGH RISK
 
-Drupal 8/9/10:
-More secure when supported and updated, but still complex → misconfigurations
+Drupal 7 = HIGH RISK
 
 WordPress
 One of the most common CMS platforms in the world
