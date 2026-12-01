@@ -1,5 +1,5 @@
 
-# Step A: Is the website even worth testing?
+# Step A: Understand How Long Will Testing the Website Take.
 
 The first step is to understand how much time it would take for you to test for SQLi.
 
