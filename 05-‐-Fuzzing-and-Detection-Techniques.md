@@ -1,6 +1,3 @@
-
-# SQL Injection Fuzzing and Detection Techniques
-
 Here is where the fun part begins!
 
 You will start by **fuzzing**, which is a technique used to find bugs, errors, and security weaknesses by entering random, unexpected, or invalid data into a program.
