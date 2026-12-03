@@ -19,5 +19,6 @@ While it is for beginners in SQLi, This guide is not intended for complete begin
 - HTML and CSS
 - How URL Encoding works
 - How to read HTTP responses
+- Burp Suite
 
 Enjoy!
