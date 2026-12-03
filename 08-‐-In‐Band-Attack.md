@@ -13,7 +13,7 @@ A UNION-based SQL injection attack uses the `UNION` SQL operator to combine the 
 
 This method allows the attacker to retrieve additional data from the database and display it on the webpage.
 
-[Continue to 08.1 - Union Attack](08.1---Union-Attack)
+08.1 Union-Attack
 
 ## 08.2 - Error-Based Attack
 
@@ -21,4 +21,4 @@ An error-based SQL injection attack depends on database error messages returned 
 
 These error messages can reveal information about the database, such as its type, version, table names, and column names.
 
-[Continue to 08.2 - Error-Based Attack](08.2---Error-Based-Attack)
+08.2 Error Based Attack
